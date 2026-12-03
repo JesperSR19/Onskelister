@@ -30,6 +30,7 @@ export const products = [
         price: 599,
         priority: 2,
         maxReservations: 1,
+        reservationGroup: 'magsafe-wallet',
         description: 'MagSafe-kortholder i ekte skinn med Find My. Ett av tre alternativer – ønsker meg kun én kortholder.',
         image: './images/nomad-leather-mag.webp',
         url: 'https://eplehuset.no/products/nomad-leather-mag-findmy-wallet-black'
@@ -41,6 +42,7 @@ export const products = [
         price: 699,
         priority: 2,
         maxReservations: 1,
+        reservationGroup: 'magsafe-wallet',
         description: 'Slank magnetisk kortholder med plass til opptil 7 kort. Ett av tre alternativer – ønsker meg kun én kortholder.',
         image: './images/peak-design-slim.webp',
         url: 'https://eplehuset.no/products/peak-design-mobile-magsafe-slim-kortholder-svart'
@@ -52,6 +54,7 @@ export const products = [
         price: 799,
         priority: 2,
         maxReservations: 1,
+        reservationGroup: 'magsafe-wallet',
         description: 'Original Apple-kortholder med MagSafe og Find My. Ett av tre alternativer – ønsker meg kun én kortholder.',
         image: './images/apple-finewoven-wallet.webp',
         url: 'https://eplehuset.no/products/iphone-finewoven-wallet-with-magsafe-mk9l4zm-a'
@@ -197,6 +200,7 @@ export const products = [
     price: 600,
     priority: 1,
     maxReservations: 1,
+    reservationGroup: 'deskmat',
     description: 'Offisiell PEAK-musematte fra Fangamer. 89 × 41 cm. Er flere musematter på listen, ønsker bare en av de utvalgte. VIKTIG! Pris er usikker grunnet kurs, frakt og toll. Gjetter 600kr',
     image: './images/peak-deskmat.webp',
     url: 'https://www.fangamer.eu/collections/peak/products/peak-game-desk-mat'
@@ -208,6 +212,7 @@ export const products = [
     price: 279,
     priority: 2,
     maxReservations: 1,
+    reservationGroup: 'deskmat',
     description: 'Hystar XXL-musematte med Lunatic Cultist-motiv fra Terraria. Er flere musematter på listen, ønsker bare en av de utvalgte.',
     image: './images/terraria-lunatic-cultist.png',
     url: 'https://www.maxgaming.no/no/musematter/hystar-terraria-lunatic-cultist-xxl-musematte'
@@ -219,6 +224,7 @@ export const products = [
     price: 279,
     priority: 2,
     maxReservations: 1,
+    reservationGroup: 'deskmat',
     description: 'Hystar XXL-musematte med Eye of Cthulhu-motiv fra Terraria. Er flere musematter på listen, ønsker bare en av de utvalgte.',
     image: './images/terraria-eye-of-cthulhu.png',
     url: 'https://www.maxgaming.no/no/musematter/hystar-terraria-eye-of-cthulhu-xxl-musematte'
@@ -226,7 +232,7 @@ export const products = [
 {
     id: 'mission-sg-75w',
     name: 'Mission SG 75W Støv- og Luftblåser – Sort',
-    category: 'Tilbehør',
+    category: 'Datautstyr',
     price: 399,
     priority: 2,
     maxReservations: 1,
@@ -365,5 +371,16 @@ export const products = [
     description: 'Engelsk Booster Bundle med 6 boosterpakker. Flere eksemplarer ønskes.',
     image: 'images/pokemon-pitch-black-bundle.webp',
     url: 'https://tcgjakt.no/p/pitch-black-bundle-engelsk'
+},
+{
+    id: 'icy-box-nvme-2bay',
+    name: 'ICY BOX 2-bay M.2 PCIe NVMe-kabinett',
+    category: 'Datautstyr',
+    price: 709,
+    priority: 1,
+    maxReservations: 1,
+    description: 'Eksternt kabinett med plass til to M.2 NVMe SSD-er. USB-C 3.2 Gen 2x2 med opptil 20 Gbit/s og verktøyfri montering.',
+    image: 'images/icy-box-nvme-2bay.avif',
+    url: 'https://www.komplett.no/product/1330360/datautstyr/pc-komponenter/harddiskerssd/eksterne-kabinetter/icy-box-2-bay-m2-pcie-nvme-kabinett'
 },
 ];

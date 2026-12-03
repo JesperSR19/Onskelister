@@ -1,11 +1,15 @@
-// Sett inn Firebase web-app konfigurasjonen her for å aktivere delte reservasjoner.
-// Firebase Console > Project settings > Your apps > Web app > Config.
-// Denne konfigurasjonen er offentlig (ikke en hemmelig API-nøkkel).
+// Firebase-konfigurasjon
 export const firebaseConfig = {
-  apiKey: '',
-  authDomain: '',
-  projectId: '',
-  appId: ''
+    apiKey: 'AIzaSyCZ2AgyhdZjJIChijjdH6jgWsZZ7YE2JDQ',
+    authDomain: 'onskeliste-1b2f5.firebaseapp.com',
+    projectId: 'onskeliste-1b2f5',
+    storageBucket: 'onskeliste-1b2f5.firebasestorage.app',
+    messagingSenderId: '757588233370',
+    appId: '1:757588233370:web:945bc11a5e3cc07bb22323'
 };
-// Velg et unikt listenavn. Bruk samme ID så lenge listen er aktiv.
+
+// Ønskelistens unike ID
 export const wishlistId = 'min-juleliste-2026';
+
+// Administratorens unike bruker-ID
+export const adminUid = 'iFx3VMSNdoalkVmoXiIbjfPHOsB3';

@@ -1,0 +1,407 @@
+/* =========================================
+   ADMINISTRASJON – ARCTIC BLUE
+   ========================================= */
+
+:root {
+    --admin-bg: #0b0e16;
+    --admin-panel: #111a29;
+    --admin-border: #26354a;
+    --admin-blue: #60a5fa;
+    --admin-text: #e8eef8;
+    --admin-muted: #94a3b8;
+    --admin-green: #4ade80;
+    --admin-red: #f87171;
+}
+
+body {
+    background: var(--admin-bg);
+    color: var(--admin-text);
+    min-height: 100vh;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* Toppmeny */
+
+.admin-header {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.admin-logo {
+    color: var(--admin-text);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.admin-logo:hover {
+    color: var(--admin-blue);
+}
+
+/* Hovedområde */
+
+.admin-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    position: relative;
+}
+
+.admin-container h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 12px 0;
+}
+
+.admin-container h2 {
+    font-size: 22px;
+    margin: 0 0 16px;
+}
+
+.admin-container p {
+    color: var(--admin-muted);
+    line-height: 1.6;
+}
+
+/* Innlogging */
+
+.admin-login {
+    max-width: 440px;
+    margin: 60px auto;
+    padding: 36px;
+    background: var(--admin-panel);
+    border: 1px solid var(--admin-border);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.admin-symbol {
+    color: var(--admin-blue);
+    font-size: 52px;
+    margin-bottom: 16px;
+}
+
+.admin-login .eyebrow {
+    color: var(--admin-blue);
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.admin-login form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.admin-login label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.admin-container input,
+.admin-container select {
+    width: 100%;
+    box-sizing: border-box;
+    background: #0b1220;
+    color: var(--admin-text);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+    padding: 13px 15px;
+    font: inherit;
+    outline: none;
+}
+
+.admin-container input:focus,
+.admin-container select:focus {
+    border-color: var(--admin-blue);
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.12);
+}
+
+.admin-container input::placeholder {
+    color: #64748b;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: var(--admin-muted);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: var(--admin-blue);
+}
+
+/* Knapper */
+
+.admin-container button,
+.admin-header button {
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: #1b2a40;
+    color: var(--admin-text);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.admin-container button:hover,
+.admin-header button:hover {
+    background: #263b57;
+    border-color: var(--admin-blue);
+}
+
+.admin-container button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#loginBtn,
+#syncProductsBtn {
+    background: #2563eb;
+    border-color: #3b82f6;
+    color: white;
+}
+
+#loginBtn:hover,
+#syncProductsBtn:hover {
+    background: #1d4ed8;
+}
+
+#loginBtn {
+    margin-top: 8px;
+}
+
+#logoutBtn {
+    color: var(--admin-red);
+}
+
+/* Statistikk */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    background: var(--admin-panel);
+    border: 1px solid var(--admin-border);
+    border-radius: 18px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.stat-card span {
+    color: var(--admin-muted);
+    font-size: 13px;
+}
+
+.stat-card strong {
+    color: var(--admin-blue);
+    font-size: 36px;
+}
+
+#statPurchased {
+    color: var(--admin-green);
+}
+
+/* Administrasjonspaneler */
+
+.admin-panel {
+    background: var(--admin-panel);
+    border: 1px solid var(--admin-border);
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+#productSearch {
+    margin-bottom: 12px;
+}
+
+#productFilter {
+    margin-bottom: 20px;
+}
+
+#reservationList,
+#adminProductList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Produkt- og reservasjonskort */
+
+.admin-product,
+.reservation-card {
+    background: #0d1522;
+    border: 1px solid var(--admin-border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.admin-product-info {
+    flex: 1;
+    min-width: 180px;
+}
+
+.admin-product h3,
+.reservation-card h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+}
+
+.admin-product p,
+.reservation-card p {
+    margin: 4px 0;
+    font-size: 13px;
+}
+
+.admin-product-image {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    background: #172235;
+    border-radius: 10px;
+}
+
+.admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* Status */
+
+.admin-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-available {
+    background: rgba(96, 165, 250, 0.12);
+    color: var(--admin-blue);
+}
+
+.status-reserved {
+    background: rgba(251, 191, 36, 0.12);
+    color: #fbbf24;
+}
+
+.status-purchased {
+    background: rgba(74, 222, 128, 0.12);
+    color: var(--admin-green);
+}
+
+.status-blocked {
+    background: rgba(148, 163, 184, 0.12);
+    color: var(--admin-muted);
+}
+
+/* Handlingsknapper */
+
+.admin-container .btn-purchased {
+    background: rgba(74, 222, 128, 0.1);
+    border-color: rgba(74, 222, 128, 0.3);
+    color: var(--admin-green);
+}
+
+.admin-container .btn-purchased:hover {
+    background: rgba(74, 222, 128, 0.2);
+}
+
+.admin-container .btn-remove {
+    background: rgba(248, 113, 113, 0.1);
+    border-color: rgba(248, 113, 113, 0.3);
+    color: var(--admin-red);
+}
+
+.admin-container .btn-remove:hover {
+    background: rgba(248, 113, 113, 0.2);
+}
+
+/* Meldinger */
+
+#loginError {
+    color: var(--admin-red);
+    font-size: 13px;
+    margin: 0;
+}
+
+#syncStatus {
+    color: var(--admin-blue);
+    font-size: 14px;
+}
+
+#noReservations {
+    padding: 20px;
+    text-align: center;
+    border: 1px dashed var(--admin-border);
+    border-radius: 12px;
+}
+
+/* Mobiltilpasning */
+
+@media (max-width: 768px) {
+    .admin-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-container {
+        padding: 16px;
+    }
+
+    .admin-panel {
+        padding: 18px;
+    }
+
+    .admin-login {
+        margin: 25px auto;
+        padding: 24px;
+    }
+
+    .admin-actions {
+        width: 100%;
+    }
+
+    .admin-actions button {
+        flex: 1;
+    }
+}
+
+@media (max-width: 400px) {
+    .stat-card {
+        padding: 16px;
+    }
+
+    .stat-card strong {
+        font-size: 28px;
+    }
+
+    .admin-header {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Administrasjon – Ønskelisten</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <div class="ambient"></div>
+
+    <header class="admin-header">
+        <a href="./index.html" class="admin-logo">
+            ✳ Ønskelisten.
+        </a>
+
+        <button id="logoutBtn" hidden>
+            Logg ut
+        </button>
+    </header>
+
+    <main class="admin-container">
+
+        <!-- Innlogging -->
+        <section id="loginSection" class="admin-login">
+
+            <div class="admin-symbol">✳</div>
+            <div class="eyebrow">KUN FOR ADMINISTRATOR</div>
+
+            <h1>Administrasjon</h1>
+            <p>Logg inn for å administrere ønskelisten.</p>
+
+            <form id="adminLoginForm">
+
+                <label for="adminEmail">E-post</label>
+                <input
+                    id="adminEmail"
+                    type="email"
+                    autocomplete="username"
+                    placeholder="Din e-postadresse"
+                    required
+                >
+
+                <label for="adminPassword">Passord</label>
+                <input
+                    id="adminPassword"
+                    type="password"
+                    autocomplete="current-password"
+                    placeholder="Ditt passord"
+                    required
+                >
+
+                <button type="submit" id="loginBtn">
+                    Logg inn ↗
+                </button>
+
+                <p id="loginError" role="alert"></p>
+
+            </form>
+
+            <a href="./index.html" class="back-link">
+                ← Tilbake til ønskelisten
+            </a>
+
+        </section>
+
+        <!-- Administrasjonspanel -->
+        <section id="adminDashboard" hidden>
+
+            <div class="eyebrow">ØNSKELISTEN / 2026</div>
+            <h1>Administrasjon</h1>
+
+            <p>Administrer produkter og reservasjoner.</p>
+
+            <!-- Statistikk -->
+            <div class="admin-stats">
+
+                <div class="stat-card">
+                    <span>Produkter</span>
+                    <strong id="statProducts">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Reservasjoner</span>
+                    <strong id="statReservations">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Kjøpt</span>
+                    <strong id="statPurchased">0</strong>
+                </div>
+
+                <div class="stat-card">
+                    <span>Tilgjengelige</span>
+                    <strong id="statAvailable">0</strong>
+                </div>
+
+            </div>
+
+            <!-- Synkronisering -->
+            <div class="admin-panel">
+
+                <h2>Firebase</h2>
+
+                <p>
+                    Synkroniser produktene og reservasjonsgrensene
+                    fra products.js til Firebase.
+                </p>
+
+                <button id="syncProductsBtn">
+                    ↻ Synkroniser produkter
+                </button>
+
+                <p id="syncStatus" role="status"></p>
+
+            </div>
+
+            <!-- Reservasjoner -->
+            <div class="admin-panel">
+
+                <h2>Aktive reservasjoner</h2>
+
+                <div id="reservationList"></div>
+
+                <p id="noReservations" hidden>
+                    Ingen aktive reservasjoner.
+                </p>
+
+            </div>
+
+            <!-- Produkter -->
+            <div class="admin-panel">
+
+                <h2>Alle produkter</h2>
+
+                <input
+                    type="search"
+                    id="productSearch"
+                    placeholder="Søk etter produkt..."
+                >
+
+                <select id="productFilter">
+                    <option value="all">Alle produkter</option>
+                    <option value="available">Tilgjengelige</option>
+                    <option value="reserved">Reserverte</option>
+                    <option value="purchased">Kjøpte</option>
+                </select>
+
+                <div id="adminProductList"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
